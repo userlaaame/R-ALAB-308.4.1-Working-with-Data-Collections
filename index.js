@@ -21,7 +21,7 @@ for (i of arr){
 }
 // console.log(arr2);
 
-//Part 3: Transforming Data
+console.log("============Part 3: Transforming Data===========")
 let arr_of_objs = []; //empty array
 let keys = arr2[0]; //array of the keys we need
 
@@ -40,7 +40,7 @@ for (let i = 1; i<arr2.length;i++){
 
 console.log(arr_of_objs);
 
-//Part 4 Sorting and Manipulating Data
+console.log("==========Part 4 Sorting and Manipulating Data===========")
 arr_of_objs.pop();
 
 console.log(arr_of_objs);
@@ -54,7 +54,7 @@ console.log(arr_of_objs);
 
 
 
-//Part 5: Full Circle
+console.log("===============Part 5: Full Circle=============")
 let str ="";
 for (c of arr_of_objs){
 
